@@ -35,6 +35,7 @@ Mermaid flowchart: users and external services around the system.
 ## 5. Architecture and technology choices
 Mermaid flowchart of the parts and how they talk.
 Then, per concern, the options table with the recommendation and why each alternative was rejected.
+Then the expected monthly running cost in one or two sentences.
 
 ## 6. Data model
 Mermaid erDiagram: entities and relationships, key fields only.
@@ -57,6 +58,7 @@ Mermaid gantt of the phases. For a group: who owns what.
 
 ## Diagram notes
 
+- GitHub, GitLab and most docs sites draw Mermaid; some editors and previewers show only the code. If the user's viewer doesn't draw it, ask whether to keep Mermaid or describe each diagram in a short list instead.
 - Keep each diagram under about 15 nodes; split rather than shrink.
 - Quote labels containing brackets or punctuation: `A["Orders (API)"]`.
 - Every diagram gets a sentence above it saying what to notice.

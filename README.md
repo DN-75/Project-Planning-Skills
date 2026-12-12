@@ -115,7 +115,7 @@ A plan can read well and still fail on day three. `spec-attack` goes looking for
 
 It works on **any plan**: a PRD, a README, a docs folder or `spec-planner` output.
 
-1. **Attacks** it for contradictions, unhandled failures, permission holes, setup mistakes, scope that won't fit the deadline, features nobody could test, steps only you can do and outdated tech claims.
+1. **Attacks** it for contradictions, unhandled failures, permission holes, setup mistakes, failures nobody would notice, running costs, accessibility gaps, scope that won't fit the deadline, features nobody could test, steps only you can do, outdated tech claims and clashes with code you already have.
 2. **Tries to disprove** every finding, and marks each one Confirmed, Unverified or Rejected.
 3. **Ranks** what survives as Blocker, Major or Minor, in `docs/attack-report.md`.
 4. **Fixes only what you approve**, and only in the plan. It never touches code.
@@ -188,7 +188,7 @@ Copy the <code>skills/spec-planner</code> and <code>skills/spec-attack</code> fo
 
 Ideas and pull requests are welcome. Good places to help:
 
-- Try it on a real idea and [open an issue](https://github.com/DN-75/Project-Planning-Skills/issues) about where it asked too much, too little or the wrong thing.
+- Try it on a real idea and [open an issue](https://github.com/DN-75/Project-Planning-Skills/issues/new/choose) about where it asked too much, too little or the wrong thing.
 - Improve a template in [`skills/spec-planner/references`](skills/spec-planner/references).
 - Add guidance for a project type it handles badly (mobile, CLI, library, game).
 

@@ -26,6 +26,22 @@ Work through each angle against the whole plan. Skip those that don't apply. The
 - Do development, test and production share anything they shouldn't?
 - Do the chosen plans and free tiers allow the expected load, storage, emails and jobs?
 
+## Running it in production
+- When something breaks, how does anyone find out? Is there error tracking, useful logs, an alert, and someone named to receive it?
+- Could a failure go unnoticed for days (a job that stops running, emails that stop sending)?
+- What does it cost each month at the expected load, and what happens to the bill if usage grows tenfold?
+
+## Accessibility
+- Can every flow be completed with a keyboard alone and with a screen reader?
+- Does any meaning rely on colour only, such as a status shown only as a red or green dot?
+- Do forms, errors and dialogs say what they are, not just how they look?
+
+## Plan against existing code
+Only when the project already has code.
+- Does the plan contradict what the code already does: a different stack, schema, route names or statuses?
+- Does it assume something exists that doesn't, or plan to rebuild something that already works?
+- Is there a migration path for existing data and users, or does the plan quietly assume a fresh start?
+
 ## Scope, deadline and team
 - Can the must-haves be built by this team in this time? Show the arithmetic: rough hours per feature against hours available, stating any hours-per-week you assumed. Present it as an estimate.
 - What could move to a later version without breaking the main purpose?

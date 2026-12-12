@@ -41,4 +41,4 @@ Branches, reviews, who may change shared files.
 Deferred features and questions, with what each blocks.
 ```
 
-Drop the Owner column and the team section for a solo project. When a phase's gate passes, replace its table with one line saying what was delivered.
+Drop the Owner column and the team section for a solo project. When a phase's gate passes, replace its table with one line saying what was delivered and listing its task IDs (`T-01 to T-09`), so references to them still resolve. Ticking a task's status is progress, not a change of plan: it never changes this file's Status.

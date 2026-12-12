@@ -1,0 +1,34 @@
+name: Planning feedback
+description: It asked too much, too little or the wrong thing, or a spec came out wrong.
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - spec-planner
+        - spec-attack
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code with Opus, Codex, Cursor...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What were you planning?
+      description: One or two sentences about the project. Leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong or felt off?
+      description: Which step or file, and what you expected instead.
+    validations:
+      required: true

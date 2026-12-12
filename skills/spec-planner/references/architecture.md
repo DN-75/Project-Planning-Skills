@@ -2,7 +2,9 @@
 
 How it is built. The source of truth for technical questions. Records choices; the comparison of alternatives lives in the overview.
 
-Decide with the user, one concern at a time, using the options table from SKILL.md. Only raise concerns this project has. Typical ones: language and framework, database, data access, auth, styling and components, file storage, email or notifications, background jobs, caching, testing, hosting and CI.
+Decide with the user, one concern at a time, using the options table from SKILL.md. Only raise concerns this project has. Typical ones: language and framework, database, data access, auth, styling and components, file storage, email or notifications, background jobs, caching, testing, hosting and CI, monitoring.
+
+Add up the monthly running cost at the expected number of users, and say at what point a free tier runs out. For students and small teams this often decides the stack.
 
 Pick the simplest design that meets the requirements. Add a cache, queue or separate service only when a named NFR or rule needs it, and say which.
 
@@ -49,6 +51,13 @@ Only if needed. Name the BR or NFR that needs it.
 What is tested, with what, and what is deliberately not.
 
 ## Environments and deployment
+
+## Monitoring
+How you will know it is broken in production: error tracking, logs (no personal data or secrets in them), and who gets alerted.
+
+## Running cost
+| Service | Plan | Monthly cost now | Limit that forces an upgrade |
+Mark prices unverified if you couldn't check them.
 
 ## Security checklist
 

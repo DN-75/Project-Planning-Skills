@@ -100,7 +100,7 @@ What you couldn't review, and why.
 | File | Hash |
 ```
 
-Get each hash with `git hash-object <file>` (it works outside a repository too).
+Get each hash with `git hash-object <file>` (it works outside a repository too). If git isn't installed, use any SHA-256 tool (`sha256sum`, `Get-FileHash`) and name it in the table header, so a rerun uses the same one.
 
 Then tell the user in chat: how many findings at each rank, each Blocker in one line, the most serious few Majors, and where the report is. Say what was not checked, and don't call the plan safe (see Step 7).
 
@@ -124,4 +124,4 @@ Say what was checked, what wasn't and what is still open. Don't call the plan sa
 
 ## Reruns
 
-Compare each file's `git hash-object` with the report. Review files that changed or are new, plus the parts they touch. Don't raise rejected findings or ones left by choice again unless the text behind them changed. Keep the history in the report and add new findings below it. If nothing changed, say so and ask whether to attack the whole plan again.
+Compare each file's hash with the report, using the same tool it names. Review files that changed or are new, plus the parts they touch. Don't raise rejected findings or ones left by choice again unless the text behind them changed. Keep the history in the report and add new findings below it. If nothing changed, say so and ask whether to attack the whole plan again.

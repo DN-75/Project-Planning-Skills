@@ -26,7 +26,7 @@ Do not read `docs/00_overview.md` (it is for people) or `docs/attack-report.md` 
 | Change behaviour or scope | 01, 02 |
 | Pick up or finish work | 07 |
 
-If two files disagree: DESIGN.md wins on appearance, 03 on technology, 02 and 01 on behaviour. Tell the user about the conflict and fix the losing file.
+If two files disagree, the file that owns the fact wins: DESIGN.md on appearance, 06 on wording, 03 on technology, 04 on data, 02 on rules and statuses, 01 on scope. If you can't tell which owns it, stop and ask. Either way, tell the user about the conflict and fix the losing file.
 
 ## Stack
 One line per layer. **Do not use:** ...
@@ -44,7 +44,7 @@ The rules whose violation would corrupt data or expose it, by BR-ID with a few w
 Update the spec that owns it, set its Status, and say in your summary that the overview diagrams need refreshing.
 
 ## Finishing a task
-Update 07, then report: what changed, how it was verified, what is left.
+Update the task's status in 07, then report: what changed, how it was verified, what is left. Progress marks don't change a file's Status; only changing a decision does.
 ```
 
 Remove rows for files the project doesn't have.

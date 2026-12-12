@@ -1,0 +1,28 @@
+name: Install problem
+description: Installing, updating or removing the skills didn't work.
+labels: ["install"]
+body:
+  - type: dropdown
+    id: method
+    attributes:
+      label: How did you install?
+      options:
+        - npx skills add
+        - Claude Code plugin marketplace
+        - Copied the folders by hand
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Agent and operating system
+      placeholder: Claude Code on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command you ran and what it printed
+      render: text
+    validations:
+      required: true
