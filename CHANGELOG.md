@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Marketplace renamed from `spec-planner` to `dn-75`. Install with `/plugin install spec-planner@dn-75`.
+
 ### spec-planner
 - "You decide" shortcut: recommended answers are taken and listed as assumptions in `01_requirements.md`.
 - Resuming no longer depends on `00_overview.md`, which has no Status of its own.

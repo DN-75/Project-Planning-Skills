@@ -1,5 +1,5 @@
 {
-  "name": "spec-planner",
+  "name": "dn-75",
   "owner": { "name": "DN-75" },
   "metadata": { "description": "Project planning skill for coding agents." },
   "plugins": [

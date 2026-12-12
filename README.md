@@ -40,7 +40,7 @@ npx skills add DN-75/Project-Planning-Skills
 
 ```text
 /plugin marketplace add DN-75/Project-Planning-Skills
-/plugin install spec-planner@spec-planner
+/plugin install spec-planner@dn-75
 ```
 
 Then, in an empty project folder, tell your agent:
@@ -173,8 +173,8 @@ npx skills remove spec-planner spec-attack
 With the Claude Code plugin:
 
 ```text
-/plugin marketplace update spec-planner
-/plugin uninstall spec-planner@spec-planner
+/plugin marketplace update dn-75
+/plugin uninstall spec-planner@dn-75
 ```
 </details>
 
