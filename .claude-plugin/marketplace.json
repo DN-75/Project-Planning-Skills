@@ -1,0 +1,12 @@
+{
+  "name": "spec-planner",
+  "owner": { "name": "spec-planner contributors" },
+  "metadata": { "description": "Project planning skill for coding agents." },
+  "plugins": [
+    {
+      "name": "spec-planner",
+      "source": "./",
+      "description": "Plan a project from a plain-English idea and write it down as approved spec files."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "spec-planner",
+  "description": "Plan a project from a plain-English idea and write it down as approved spec files, including AGENTS.md and DESIGN.md.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["planning", "specs", "architecture", "agents-md"]
+}
