@@ -2,6 +2,8 @@
   "name": "spec-planner",
   "description": "Plan a project from a plain-English idea and write it down as approved spec files, including AGENTS.md and DESIGN.md.",
   "version": "0.1.0",
+  "author": { "name": "DN-75", "url": "https://github.com/DN-75" },
+  "homepage": "https://github.com/DN-75/Project-Planning-Skills",
   "license": "MIT",
   "keywords": ["planning", "specs", "architecture", "agents-md"]
 }
