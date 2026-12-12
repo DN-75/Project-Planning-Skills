@@ -15,7 +15,7 @@ The project has no code yet, so mark commands as planned. Never present a comman
 
 ## Reading the specs
 Read only what the task needs. Search for the heading; don't load whole files.
-Do not read `docs/00_overview.md`; it is for people.
+Do not read `docs/00_overview.md` (it is for people) or `docs/attack-report.md` (review history).
 
 | Task | Read |
 |---|---|

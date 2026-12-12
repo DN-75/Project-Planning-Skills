@@ -133,4 +133,6 @@ Fix the findings with the user.
 
 Follow [references/agents-md.md](references/agents-md.md). Then give a short wrap-up: the files written, anything left in the backlog, and the first task from the tracker.
 
+If the `spec-attack` skill is available, offer to run it now: it looks for holes in the plan while they are still cheap to fix.
+
 Planning ends here. Don't start building unless the user asks.

@@ -13,6 +13,7 @@
   <a href="#install">Install</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#what-you-get">What you get</a> ·
+  <a href="#attack-the-plan-before-you-build">Attack the plan</a> ·
   <a href="#why-not-just-ask-the-agent-to-build-it">Why</a> ·
   <a href="#faq">FAQ</a>
 </p>
@@ -26,6 +27,8 @@
 </p>
 
 ## Install
+
+Two skills come in one repo: `spec-planner` writes the plan and `spec-attack` tries to break it.
 
 **Any coding agent** (Claude Code, Codex, Cursor and others):
 
@@ -104,6 +107,21 @@ your-project/
 
 Files that don't apply are skipped. A command-line tool gets no `DESIGN.md`, and a static site gets no database schema.
 
+## Attack the plan before you build
+
+A plan can read well and still fail on day three. `spec-attack` goes looking for that failure first.
+
+> Use spec-attack on my plan.
+
+It works on **any plan**: a PRD, a README, a docs folder or `spec-planner` output.
+
+1. **Attacks** it for contradictions, unhandled failures, permission holes, setup mistakes, scope that won't fit the deadline, features nobody could test, steps only you can do and outdated tech claims.
+2. **Tries to disprove** every finding, and marks each one Confirmed, Unverified or Rejected.
+3. **Ranks** what survives as Blocker, Major or Minor, in `docs/attack-report.md`.
+4. **Fixes only what you approve**, and only in the plan. It never touches code.
+
+Run it again after changes and it reviews what changed, without repeating what you already turned down.
+
 ## Who it's for
 
 - **Solo builders** who want the agent to stop guessing.
@@ -149,7 +167,7 @@ With the skills CLI:
 
 ```bash
 npx skills update
-npx skills remove spec-planner
+npx skills remove spec-planner spec-attack
 ```
 
 With the Claude Code plugin:
@@ -163,7 +181,7 @@ With the Claude Code plugin:
 <details>
 <summary><b>Can I install it by hand?</b></summary>
 
-Copy the <code>skills/spec-planner</code> folder into your agent's skills folder, for example <code>~/.claude/skills/</code>.
+Copy the <code>skills/spec-planner</code> and <code>skills/spec-attack</code> folders into your agent's skills folder, for example <code>~/.claude/skills/</code>.
 </details>
 
 ## Contributing
@@ -174,7 +192,8 @@ Ideas and pull requests are welcome. Good places to help:
 - Improve a template in [`skills/spec-planner/references`](skills/spec-planner/references).
 - Add guidance for a project type it handles badly (mobile, CLI, library, game).
 
-The workflow itself is in [`SKILL.md`](skills/spec-planner/SKILL.md).
+The workflows are in [`spec-planner/SKILL.md`](skills/spec-planner/SKILL.md) and [`spec-attack/SKILL.md`](skills/spec-attack/SKILL.md).
+
 
 ## Star it
 

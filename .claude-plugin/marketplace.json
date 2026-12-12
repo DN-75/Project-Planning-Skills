@@ -6,7 +6,7 @@
     {
       "name": "spec-planner",
       "source": "./",
-      "description": "Plan a project from a plain-English idea and write it down as approved spec files."
+      "description": "Plan a project as approved spec files, then attack the plan for holes before building."
     }
   ]
 }
