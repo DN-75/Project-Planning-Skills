@@ -14,22 +14,22 @@ Two readers, kept apart:
 
 ## The files
 
-| Order | File | Reader | Make it when | Template |
-|---|---|---|---|---|
-| 1 | `docs/00_overview.md` | People | Always | [references/overview.md](references/overview.md) |
-| 2 | `docs/01_requirements.md` | Agents | Always | [references/requirements.md](references/requirements.md) |
-| 3 | `docs/02_domain-and-rules.md` | Agents | Always | [references/domain-and-rules.md](references/domain-and-rules.md) |
-| 4 | `docs/03_architecture.md` | Agents | Always | [references/architecture.md](references/architecture.md) |
-| 5 | `docs/04_database-schema.md` | Agents | The project stores data in a database | [references/database-schema.md](references/database-schema.md) |
-| 6 | `docs/05_api-and-pages.md` | Agents | It has an API, pages, screens or commands | [references/api-and-pages.md](references/api-and-pages.md) |
-| 7 | `docs/06_content-copy.md` | Agents | It has a user interface | [references/content-copy.md](references/content-copy.md) |
-| 8 | `DESIGN.md` (project root) | Agents | It has a user interface | [references/design.md](references/design.md) |
-| 9 | `docs/07_task-tracker.md` | Agents | Always | [references/task-tracker.md](references/task-tracker.md) |
-| 10 | `AGENTS.md` and `CLAUDE.md` (project root) | Agents | Always, and last | [references/agents-md.md](references/agents-md.md) |
+| Order | File | Reader | Make it when | Adds to the overview | Template |
+|---|---|---|---|---|---|
+| 0 | `docs/00_overview.md` | People | Always. Written with headings 1-3 only | - | [references/overview.md](references/overview.md) |
+| 1 | `docs/01_requirements.md` | Agents | Always | - | [references/requirements.md](references/requirements.md) |
+| 2 | `docs/02_domain-and-rules.md` | Agents | Always | 4, 7, 8 | [references/domain-and-rules.md](references/domain-and-rules.md) |
+| 3 | `docs/03_architecture.md` | Agents | Always | 5 | [references/architecture.md](references/architecture.md) |
+| 4 | `docs/04_database-schema.md` | Agents | The project stores data in a database | 6 | [references/database-schema.md](references/database-schema.md) |
+| 5 | `docs/05_api-and-pages.md` | Agents | It has an API, pages, screens or commands | 9 | [references/api-and-pages.md](references/api-and-pages.md) |
+| 6 | `docs/06_content-copy.md` | Agents | It has a user interface | - | [references/content-copy.md](references/content-copy.md) |
+| 7 | `DESIGN.md` (project root) | Agents | It has a user interface | - | [references/design.md](references/design.md) |
+| 8 | `docs/07_task-tracker.md` | Agents | Always | 10 | [references/task-tracker.md](references/task-tracker.md) |
+| 9 | `AGENTS.md` and `CLAUDE.md` (project root) | Agents | Always, and last | - | [references/agents-md.md](references/agents-md.md) |
 
 Read a template only when you reach that file. Keep the numbers in the file names even when a file is skipped, so names mean the same thing in every project.
 
-`00_overview.md` is the exception to the loop below: it has no Status header and is never approved on its own. Sections 1-3 are written together with `01_requirements.md`, and each later section is added when its spec is approved. When resuming, judge where you are from the agent files' Status lines, never from the overview.
+`00_overview.md` is file 0 and goes through the same loop as the rest: it is written with headings 1-3 only (what and why, who uses it, feature tour), reviewed and approved. Its later headings are added when the spec in the "Adds to the overview" column is approved, and shown to the user in that file's review; they don't need a separate approval. Writing them earlier would mean inventing decisions not yet made.
 
 ## Step 0: See what already exists
 
@@ -59,6 +59,8 @@ Also settle the vocabulary: if a word could mean two things ("order", "booking",
 
 Stop when the next question would not change what you write.
 
+These questions cover the whole project. Details that only one file needs (a status's transitions, a field's format, a page's states) wait for that file's turn in Step 3.
+
 If the user says "you decide" (for one question or all of them), take your recommended answers, list each one under Assumptions in `01_requirements.md`, and point them out when that file is reviewed. They stay easy to find and overturn.
 
 ## Step 2: Agree on the file set
@@ -67,17 +69,17 @@ Show which files you will create for this project, which you will skip and why. 
 
 ## Step 3: Write the files, one at a time
 
-Repeat this loop for each file, in table order:
+Repeat this loop for each file, in table order, starting with `00_overview.md`:
 
-1. Read its template.
-2. Tell the user briefly what will go in it and raise the decisions it depends on. Settle them in conversation.
-3. Write the file with `Status: Draft`.
-4. Summarise the choices you made that the user didn't explicitly make, and ask them to review.
-5. Apply changes. When they approve, set `Status: Approved` and add or update the matching sections of `00_overview.md`.
+1. **Prepare.** Read its template, and check what this file needs against what the user has already told you.
+2. **Ask only what is missing.** If the file depends on something not yet settled, ask it, one question at a time, with your suggested answer. If nothing is missing, say so in one line and go straight to writing.
+3. **Write** the file with `Status: Draft`.
+4. **Hand it over and stop.** List the choices you made that the user didn't explicitly make, ask them to review, and **end your turn**. Do not write, draft, outline or ask questions about the next file in the same reply.
+5. **Act on the reply.** If they ask for changes, apply them, show what changed and stop again. Only a clear approval ("approved", "looks good", "next") moves on: set `Status: Approved`, add the overview headings this file unlocks, and start the next file at step 1.
 
-Never write several files ahead. Later files are built on earlier ones, so a wrong assumption caught now costs one edit instead of six.
+One file per turn, every time. Later files are built on earlier ones, so a wrong assumption caught now costs one edit instead of six, and the user only has to review one thing at a time.
 
-A file cannot be `Approved` while it has open questions. If the user wants to decide later, move the question to the tracker's backlog with a note on what it blocks.
+A file cannot be `Approved` while it has open questions. If the user wants to decide later, move it to a `## Deferred` list in that file with a note on what it blocks; deferred items don't block approval. When you write the task tracker, copy every deferred item into its backlog.
 
 ### Choosing technology
 

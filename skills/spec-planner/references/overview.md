@@ -2,22 +2,27 @@
 
 The one file written for people. Plain English, short paragraphs, diagrams. Someone who has never seen the project should understand it from this file alone.
 
-Sections 1-3 are written first, together with the requirements. Sections 4-10 are added as the matching spec is approved; don't leave empty headings for them in the meantime. Skip any that don't apply.
+This is file 0. Write it first with sections 1-3 only, from the answers to the upfront questions, and have it reviewed and approved like any other file. Later sections are added when the matching spec is approved and shown in that spec's review; don't leave empty headings for them in the meantime. Skip any that don't apply.
 
 | Section | Add when this is approved |
 |---|---|
-| 4 System context | Requirements and domain |
+| 1 What and why, 2 Who uses it, 3 Feature tour | Written as file 0 |
+| 4 System context, 7 Status life cycles, 8 Key flows | 02_domain-and-rules |
 | 5 Architecture and tech choices | 03_architecture |
 | 6 Data model | 04_database-schema |
-| 7 Status life cycles, 8 Key flows | 02_domain-and-rules |
 | 9 Page map | 05_api-and-pages |
 | 10 Timeline and team | 07_task-tracker |
+| 11 Decision history | The first time an approved decision changes |
+
+If a later spec changes what sections 1-3 say (a feature dropped, a user role added), update them in the same review.
 
 ## Skeleton
 
 ```markdown
 # <Project name>
 
+> Status: Draft
+> Last reviewed: YYYY-MM-DD
 > Audience: people. Coding agents: do not read this file; the specs are in the other files in this folder.
 
 ## 1. What we are building and why

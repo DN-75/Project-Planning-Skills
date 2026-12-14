@@ -75,6 +75,8 @@ spec-planner splits the two readers:
   <img src="assets/how-it-works.svg" width="100%" alt="Your idea, then questions one at a time, then agree the file list. Each spec is drafted and approved by you, one by one. Then a cross-check, then AGENTS.md." />
 </p>
 
+First it asks about the whole project. Then it builds one file at a time, starting with the overview: it asks anything that file still needs, writes it, and stops for your review. Nothing moves to the next file until you approve this one.
+
 A tech choice looks like this (an example):
 
 | Option | Verdict | Why |
